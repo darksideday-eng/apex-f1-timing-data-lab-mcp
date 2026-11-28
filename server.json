@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.apexinsiders/live-timing",
+  "title": "Apex Live Timing",
+  "description": "F1 live timing for your AI: laps, sectors, tyres, gaps, race control and radio, live and all 2026.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apexinsiders.com/live/",
+  "repository": {
+    "url": "https://github.com/darksideday-eng/apex-live-timing-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://timing.apexinsiders.com/mcp"
+    }
+  ]
+}
