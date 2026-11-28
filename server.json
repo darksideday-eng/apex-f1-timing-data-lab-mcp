@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.apexinsiders/live-timing",
-  "title": "Apex Live Timing",
-  "description": "F1 live timing for your AI: laps, sectors, tyres, gaps, race control and radio, live and all 2026.",
-  "version": "1.0.0",
+  "name": "com.apexinsiders/f1-timing-data-lab",
+  "title": "Apex F1 Timing & Data Lab",
+  "description": "F1 live timing and Data Lab analysis for your AI: laps, tyres, gaps, race pace and season stats.",
+  "version": "1.1.0",
   "websiteUrl": "https://apexinsiders.com/live/",
   "repository": {
-    "url": "https://github.com/darksideday-eng/apex-live-timing-mcp",
+    "url": "https://github.com/darksideday-eng/apex-f1-timing-data-lab-mcp",
     "source": "github"
   },
   "remotes": [

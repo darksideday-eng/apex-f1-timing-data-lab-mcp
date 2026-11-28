@@ -1,4 +1,4 @@
-# Apex Live Timing for your AI
+# Apex F1 Timing & Data Lab for your AI
 
 Connect Claude, ChatGPT or any AI app that speaks [MCP](https://modelcontextprotocol.io) to the [Apex Insiders](https://apexinsiders.com) F1 live timing and the [Apex Data Lab](https://apexinsiders.com/data/), and ask it about the session that is on right now, any session of the 2026 season, or the season as a whole.
 
@@ -32,7 +32,7 @@ Your AI picks the right data itself. You don't need to know what any of the tool
 
 1. Open **Settings**, then **Connectors**.
 2. Choose **Add custom connector**.
-3. Name it `Apex Live Timing` and paste `https://timing.apexinsiders.com/mcp` as the address.
+3. Name it `Apex F1 Timing & Data Lab` and paste `https://timing.apexinsiders.com/mcp` as the address.
 4. Start a chat and ask an F1 question. Claude asks before using it the first time.
 
 Custom connectors may need a paid Claude plan.
@@ -40,7 +40,7 @@ Custom connectors may need a paid Claude plan.
 ### Claude Code
 
 ```bash
-claude mcp add --transport http apex-timing https://timing.apexinsiders.com/mcp
+claude mcp add --transport http apex-f1 https://timing.apexinsiders.com/mcp
 ```
 
 ### ChatGPT
@@ -54,7 +54,7 @@ Anything that accepts a remote MCP server over HTTP works. In Cursor's `mcp.json
 ```json
 {
   "mcpServers": {
-    "apex-timing": {
+    "apex-f1": {
       "url": "https://timing.apexinsiders.com/mcp"
     }
   }
@@ -66,7 +66,7 @@ In VS Code's `mcp.json`:
 ```json
 {
   "servers": {
-    "apex-timing": {
+    "apex-f1": {
       "type": "http",
       "url": "https://timing.apexinsiders.com/mcp"
     }
